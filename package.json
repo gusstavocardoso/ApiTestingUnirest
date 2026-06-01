@@ -23,12 +23,12 @@
     "unirest": "^0.6.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^1.2.2",
-    "@vitest/ui": "^1.2.2",
+    "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/ui": "^4.1.8",
     "chai": "^5.0.3",
     "dotenv": "^16.4.1",
     "mocha": "^10.2.0",
     "prettier": "^3.2.5",
-    "vitest": "^1.2.2"
+    "vitest": "^4.1.8"
   }
 }
